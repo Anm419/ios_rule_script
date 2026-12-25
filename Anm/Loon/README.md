@@ -131,7 +131,6 @@ DOMAIN-SUFFIX,xtkj99.com
 DOMAIN-SUFFIX,codem.cc
 DOMAIN-SUFFIX,synergypeak.org,DIRECT
 DOMAIN-SUFFIX,speedtest.cn
-DOMAIN-SUFFIX,api-flowercloud.com
 ```
 
 ## Synthesis_Inner
